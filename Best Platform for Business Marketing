@@ -1,0 +1,27 @@
+import matplotlib.pyplot as plt
+
+# Adding \n puts the percentage on a new line right under the name
+platforms = [
+    'Google\n(48.9%)',
+    'Meta\n(32.6%)',
+    'Amazon Ads\n(11.4%)',
+    'TikTok\n(5.5%)',
+    'Snapchat\n(1.0%)',
+    'Pinterest\n(0.7%)',
+]
+revenue = [294.7, 196.2, 68.6, 33.1, 5.93, 4.22]
+colors = ['#FFD1DC', '#CDB4DB', '#BDE0FE', '#CAFFBF', '#FDFFB6', '#FFC8A2']
+
+plt.pie(
+    revenue, colors=colors, wedgeprops={'edgecolor': 'white', 'linewidth': 2}
+)
+plt.legend(
+    platforms,
+    loc='center left',
+    bbox_to_anchor=(1, 0.5),
+    fontsize=8,
+    labelspacing=1.2,
+)
+plt.title('Best Marketing Platforms')
+plt.tight_layout()
+plt.show()
